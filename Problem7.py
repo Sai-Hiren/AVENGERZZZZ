@@ -352,5 +352,5 @@ def main_menu():
         else:
             print(" Invalid main menu selection.")
 
-if __name__ == '__main__':
-    main_menu()
+
+main_menu()
